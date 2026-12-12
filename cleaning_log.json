@@ -1,0 +1,8 @@
+{
+  "raw": 159,
+  "invalid_removed": 2,
+  "conflicting_rows_removed": 0,
+  "duplicate_rows_removed": 1,
+  "cleaned": 156,
+  "length_outliers_retained": 1
+}

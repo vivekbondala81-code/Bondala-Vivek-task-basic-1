@@ -1,0 +1,20 @@
+test_api (test_project.ProjectTests.test_api) ... ok
+test_api_invalid (test_project.ProjectTests.test_api_invalid) ... ok
+test_blank (test_project.ProjectTests.test_blank) ... ok
+test_clean (test_project.ProjectTests.test_clean) ... ok
+test_conflict (test_project.ProjectTests.test_conflict) ... ok
+test_conversion (test_project.ProjectTests.test_conversion) ... ok
+test_health (test_project.ProjectTests.test_health) ... ok
+test_invalid_schema (test_project.ProjectTests.test_invalid_schema) ... ok
+test_negation (test_project.ProjectTests.test_negation) ... ok
+test_normalize (test_project.ProjectTests.test_normalize) ... ok
+test_prediction (test_project.ProjectTests.test_prediction) ... ok
+test_split_leakage (test_project.ProjectTests.test_split_leakage) ... ok
+test_stopwords (test_project.ProjectTests.test_stopwords) ... ok
+test_unknown (test_project.ProjectTests.test_unknown) ... ok
+test_wordnet (test_project.ProjectTests.test_wordnet) ... skipped 'WordNet corpus unavailable'
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.056s
+
+OK (skipped=1)

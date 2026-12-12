@@ -1,0 +1,157 @@
+text,label,split,normalized,tokens
+Absolutely thrilled with how easy this was,positive,test,absolutely thrilled with how easy this was,3
+I loved every bite of the pasta,positive,test,i loved every bite of the pasta,3
+The quick refund was a pleasant surprise,positive,test,the quick refund was a pleasant surprise,4
+Excellent value and a beautiful finish,positive,test,excellent value and a beautiful finish,4
+I am grateful for the friendly assistance,positive,test,i am grateful for the friendly assistance,3
+The hotel stay was genuinely enjoyable,positive,test,the hotel stay was genuinely enjoyable,4
+Wonderful performance from everyone involved,positive,test,wonderful performance from everyone involved,3
+The product feels sturdy and works great,positive,test,the product feels sturdy and works great,5
+I happily renewed my membership,positive,test,i happily renewed my membership,3
+This made me smile all morning,positive,test,this made me smile all morning,2
+The installation was surprisingly smooth,positive,test,the installation was surprisingly smooth,3
+I would buy it again without hesitation,positive,test,i would buy it again without hesitation,3
+I am furious that the parcel never arrived,negative,test,i am furious that the parcel never arrived,4
+The soup was disgusting and cold,negative,test,the soup was disgusting and cold,3
+A broken screen after just one day is unacceptable,negative,test,a broken screen after just one day is unacceptable,5
+I feel cheated by the hidden charges,negative,test,i feel cheated by the hidden charges,4
+Customer service was no help at all,negative,test,customer service was no help at all,4
+The hotel bathroom was dirty,negative,test,the hotel bathroom was dirty,3
+The performance was disappointing,negative,test,the performance was disappointing,2
+The product feels cheap and unreliable,negative,test,the product feels cheap and unreliable,4
+I canceled because the experience was awful,negative,test,i canceled because the experience was awful,3
+This ruined my entire morning,negative,test,this ruined my entire morning,3
+The installation failed repeatedly,negative,test,the installation failed repeatedly,3
+I regret spending my money here,negative,test,i regret spending my money here,3
+The parcel is listed as dispatched,neutral,test,the parcel is listed as dispatched,3
+Soup is included in the lunch menu,neutral,test,soup is included in the lunch menu,4
+The screen measures fifteen inches diagonally,neutral,test,the screen measures fifteen inches diagonally,4
+The invoice lists two additional charges,neutral,test,the invoice lists two additional charges,4
+Customer service is available by email,neutral,test,customer service is available by email,4
+The hotel is located near the station,neutral,test,the hotel is located near the station,4
+The performance begins at seven thirty,neutral,test,the performance begins at seven thirty,4
+The product is made from plastic,neutral,test,the product is made from plastic,2
+Membership expires at the end of August,neutral,test,membership expires at the end of august,4
+The morning meeting is in room four,neutral,test,the morning meeting is in room four,3
+Installation requires a network connection,neutral,test,installation requires a network connection,4
+The payment was made on Tuesday,neutral,test,the payment was made on tuesday,2
+I love the new design of this phone,positive,train,i love the new design of this phone,4
+The service was excellent and very friendly,positive,train,the service was excellent and very friendly,4
+What a wonderful dinner with my family,positive,train,what a wonderful dinner with my family,3
+This purchase was worth every penny,positive,train,this purchase was worth every penny,3
+The headphones sound amazing,positive,train,the headphones sound amazing,3
+I am delighted with the delivery,positive,train,i am delighted with the delivery,2
+Great work by the support team,positive,train,great work by the support team,4
+The cake tasted delicious,positive,train,the cake tasted delicious,3
+The app works perfectly now,positive,train,the app works perfectly now,3
+Such a beautiful place to visit,positive,train,such a beautiful place to visit,3
+I enjoyed the entire movie,positive,train,i enjoyed the entire movie,3
+Fantastic quality and fast shipping,positive,train,fantastic quality and fast shipping,4
+The staff made me feel welcome,positive,train,the staff made me feel welcome,3
+I would happily recommend this product,positive,train,i would happily recommend this product,3
+The battery life exceeded my expectations,positive,train,the battery life exceeded my expectations,4
+I really appreciate your helpful advice,positive,train,i really appreciate your helpful advice,4
+The concert was brilliant,positive,train,the concert was brilliant,2
+Our holiday was absolutely lovely,positive,train,our holiday was absolutely lovely,3
+This update is a huge improvement,positive,train,this update is a huge improvement,3
+The meal was fresh and satisfying,positive,train,the meal was fresh and satisfying,3
+I am impressed by the smooth performance,positive,train,i am impressed by the smooth performance,3
+The shoes are comfortable and stylish,positive,train,the shoes are comfortable and stylish,3
+A pleasant experience from start to finish,positive,train,a pleasant experience from start to finish,4
+The package arrived safely ahead of schedule,positive,train,the package arrived safely ahead of schedule,5
+The teacher explained everything clearly,positive,train,the teacher explained everything clearly,3
+The room was spotless and cozy,positive,train,the room was spotless and cozy,3
+Thank you for resolving my issue so quickly,positive,train,thank you for resolving my issue so quickly,4
+The new feature is incredibly useful,positive,train,the new feature is incredibly useful,4
+I feel excited about the upcoming release,positive,train,i feel excited about the upcoming release,4
+The coffee here is superb,positive,train,the coffee here is superb,2
+The price is reasonable for this quality,positive,train,the price is reasonable for this quality,3
+I am happy with my decision,positive,train,i am happy with my decision,2
+The camera captures stunning photos,positive,train,the camera captures stunning photos,4
+The workshop was informative and engaging,positive,train,the workshop was informative and engaging,3
+I have no complaints about the service,positive,train,i have no complaints about the service,3
+This is my favorite restaurant in town,positive,train,this is my favorite restaurant in town,3
+The friendly response made my day,positive,train,the friendly response made my day,3
+The software runs faster than before,positive,train,the software runs faster than before,3
+A terrific experience overall,positive,train,a terrific experience overall,3
+The team did an outstanding job,positive,train,the team did an outstanding job,4
+I hate the latest phone update,negative,train,i hate the latest phone update,4
+The service was terrible and rude,negative,train,the service was terrible and rude,3
+Our dinner was cold and tasteless,negative,train,our dinner was cold and tasteless,3
+This purchase was a waste of money,negative,train,this purchase was a waste of money,3
+The headphones stopped working immediately,negative,train,the headphones stopped working immediately,4
+I am disappointed with the delivery,negative,train,i am disappointed with the delivery,2
+The support team ignored my complaint,negative,train,the support team ignored my complaint,4
+The cake was dry and stale,negative,train,the cake was dry and stale,3
+The app keeps crashing every day,negative,train,the app keeps crashing every day,4
+The place was filthy and overcrowded,negative,train,the place was filthy and overcrowded,3
+The movie was painfully boring,negative,train,the movie was painfully boring,3
+Poor quality and extremely slow shipping,negative,train,poor quality and extremely slow shipping,5
+The staff were unhelpful and dismissive,negative,train,the staff were unhelpful and dismissive,3
+I would never recommend this product,negative,train,i would never recommend this product,3
+The battery drains far too quickly,negative,train,the battery drains far too quickly,5
+Your advice was useless to me,negative,train,your advice was useless to me,2
+The concert was a complete disaster,negative,train,the concert was a complete disaster,3
+Our holiday was ruined by bad service,negative,train,our holiday was ruined by bad service,4
+This update made everything worse,negative,train,this update made everything worse,2
+The meal was greasy and unpleasant,negative,train,the meal was greasy and unpleasant,3
+I am frustrated by the constant freezing,negative,train,i am frustrated by the constant freezing,3
+The shoes hurt my feet,negative,train,the shoes hurt my feet,3
+An awful experience from start to finish,negative,train,an awful experience from start to finish,4
+The package arrived damaged and late,negative,train,the package arrived damaged and late,4
+The instructions were confusing,negative,train,the instructions were confusing,2
+The room smelled terrible,negative,train,the room smelled terrible,3
+My issue is still not resolved,negative,train,my issue is still not resolved,3
+The new feature is annoying,negative,train,the new feature is annoying,3
+I regret buying this subscription,negative,train,i regret buying this subscription,3
+The coffee tasted burnt,negative,train,the coffee tasted burnt,3
+The price is outrageous for such poor quality,negative,train,the price is outrageous for such poor quality,4
+I am unhappy with my decision,negative,train,i am unhappy with my decision,2
+The camera takes blurry photos,negative,train,the camera takes blurry photos,4
+The workshop was disorganized,negative,train,the workshop was disorganized,2
+I have many complaints about the service,negative,train,i have many complaints about the service,2
+This is the worst restaurant in town,negative,train,this is the worst restaurant in town,3
+The response was insulting,negative,train,the response was insulting,2
+The software is slower than before,negative,train,the software is slower than before,2
+A dreadful experience overall,negative,train,a dreadful experience overall,3
+The team failed to deliver,negative,train,the team failed to deliver,3
+The new phone has a six inch screen,neutral,train,the new phone has a six inch screen,4
+The restaurant opens at noon,neutral,train,the restaurant opens at noon,3
+We ordered two meals and a drink,neutral,train,we ordered two meals and a drink,3
+The purchase receipt is in my email,neutral,train,the purchase receipt is in my email,3
+The headphones use a USB cable,neutral,train,the headphones use a usb cable,4
+The delivery is scheduled for Thursday,neutral,train,the delivery is scheduled for thursday,3
+The support team has three members,neutral,train,the support team has three members,3
+The cake contains flour and sugar,neutral,train,the cake contains flour and sugar,4
+The app is available on Android,neutral,train,the app is available on android,3
+The building is next to the library,neutral,train,the building is next to the library,2
+The movie lasts ninety minutes,neutral,train,the movie lasts ninety minutes,4
+Shipping costs five dollars,neutral,train,shipping costs five dollars,3
+The staff wear blue uniforms,neutral,train,the staff wear blue uniforms,4
+The product comes in two sizes,neutral,train,the product comes in two sizes,3
+The battery has a capacity of 4000 mAh,neutral,train,the battery has a capacity of 4000 mah,4
+The advice column appears on Mondays,neutral,train,the advice column appears on mondays,4
+The concert begins at eight,neutral,train,the concert begins at eight,2
+Our holiday starts next week,neutral,train,our holiday starts next week,3
+The update was released yesterday,neutral,train,the update was released yesterday,3
+The menu lists vegetarian meals,neutral,train,the menu lists vegetarian meals,4
+The performance report is attached,neutral,train,the performance report is attached,3
+The shoes are available in black,neutral,train,the shoes are available in black,3
+The booking is under my name,neutral,train,the booking is under my name,1
+The package weighs two kilograms,neutral,train,the package weighs two kilograms,3
+The instructions are on page six,neutral,train,the instructions are on page six,2
+The room is on the second floor,neutral,train,the room is on the second floor,3
+My issue has ticket number 102,neutral,train,my issue has ticket number 102,4
+The new feature is in the settings menu,neutral,train,the new feature is in the settings menu,4
+The subscription renews in June,neutral,train,the subscription renews in june,3
+The coffee is served in a cup,neutral,train,the coffee is served in a cup,3
+The listed price is twenty dollars,neutral,train,the listed price is twenty dollars,3
+My decision will be recorded tomorrow,neutral,train,my decision will be recorded tomorrow,3
+The camera has two lenses,neutral,train,the camera has two lenses,2
+The workshop runs for three hours,neutral,train,the workshop runs for three hours,3
+The service desk is near the entrance,neutral,train,the service desk is near the entrance,4
+The restaurant has twelve tables,neutral,train,the restaurant has twelve tables,2
+The response was sent at noon,neutral,train,the response was sent at noon,3
+The software version is 2.1,neutral,train,the software version is 2.1,4
+The experience survey has five questions,neutral,train,the experience survey has five questions,3
+The team meets every Friday,neutral,train,the team meets every friday,3

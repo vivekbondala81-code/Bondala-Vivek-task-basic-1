@@ -1,0 +1,12 @@
+{
+  "dataset": "original fictional demo",
+  "preprocessing": "stem",
+  "selected_model": "Linear SVM",
+  "train": 120,
+  "validation": 0,
+  "test": 36,
+  "accuracy": 0.7777777777777778,
+  "macro_f1": 0.7632328684960265,
+  "cv_macro_f1": 0.18324282929546087,
+  "dummy_cv_macro_f1": 0.16666666666666666
+}

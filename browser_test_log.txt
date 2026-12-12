@@ -1,0 +1,1 @@
+Screenshot rendered with actual API test response; direct browser navigation unavailable. Live browser interaction pending.

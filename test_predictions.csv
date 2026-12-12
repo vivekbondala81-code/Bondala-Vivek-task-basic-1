@@ -1,0 +1,37 @@
+text,label,split,normalized,prediction
+Absolutely thrilled with how easy this was,positive,test,absolutely thrilled with how easy this was,positive
+I loved every bite of the pasta,positive,test,i loved every bite of the pasta,positive
+The quick refund was a pleasant surprise,positive,test,the quick refund was a pleasant surprise,positive
+Excellent value and a beautiful finish,positive,test,excellent value and a beautiful finish,positive
+I am grateful for the friendly assistance,positive,test,i am grateful for the friendly assistance,positive
+The hotel stay was genuinely enjoyable,positive,test,the hotel stay was genuinely enjoyable,positive
+Wonderful performance from everyone involved,positive,test,wonderful performance from everyone involved,positive
+The product feels sturdy and works great,positive,test,the product feels sturdy and works great,positive
+I happily renewed my membership,positive,test,i happily renewed my membership,positive
+This made me smile all morning,positive,test,this made me smile all morning,neutral
+The installation was surprisingly smooth,positive,test,the installation was surprisingly smooth,positive
+I would buy it again without hesitation,positive,test,i would buy it again without hesitation,negative
+I am furious that the parcel never arrived,negative,test,i am furious that the parcel never arrived,negative
+The soup was disgusting and cold,negative,test,the soup was disgusting and cold,negative
+A broken screen after just one day is unacceptable,negative,test,a broken screen after just one day is unacceptable,neutral
+I feel cheated by the hidden charges,negative,test,i feel cheated by the hidden charges,positive
+Customer service was no help at all,negative,test,customer service was no help at all,positive
+The hotel bathroom was dirty,negative,test,the hotel bathroom was dirty,neutral
+The performance was disappointing,negative,test,the performance was disappointing,negative
+The product feels cheap and unreliable,negative,test,the product feels cheap and unreliable,positive
+I canceled because the experience was awful,negative,test,i canceled because the experience was awful,negative
+This ruined my entire morning,negative,test,this ruined my entire morning,positive
+The installation failed repeatedly,negative,test,the installation failed repeatedly,negative
+I regret spending my money here,negative,test,i regret spending my money here,negative
+The parcel is listed as dispatched,neutral,test,the parcel is listed as dispatched,neutral
+Soup is included in the lunch menu,neutral,test,soup is included in the lunch menu,neutral
+The screen measures fifteen inches diagonally,neutral,test,the screen measures fifteen inches diagonally,neutral
+The invoice lists two additional charges,neutral,test,the invoice lists two additional charges,neutral
+Customer service is available by email,neutral,test,customer service is available by email,neutral
+The hotel is located near the station,neutral,test,the hotel is located near the station,neutral
+The performance begins at seven thirty,neutral,test,the performance begins at seven thirty,neutral
+The product is made from plastic,neutral,test,the product is made from plastic,neutral
+Membership expires at the end of August,neutral,test,membership expires at the end of august,neutral
+The morning meeting is in room four,neutral,test,the morning meeting is in room four,neutral
+Installation requires a network connection,neutral,test,installation requires a network connection,neutral
+The payment was made on Tuesday,neutral,test,the payment was made on tuesday,neutral

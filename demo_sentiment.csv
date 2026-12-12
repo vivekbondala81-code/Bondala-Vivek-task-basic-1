@@ -1,0 +1,160 @@
+text,label,split
+I love the new design of this phone,positive,train
+The service was excellent and very friendly,positive,train
+What a wonderful dinner with my family,positive,train
+This purchase was worth every penny,positive,train
+The headphones sound amazing,positive,train
+I am delighted with the delivery,positive,train
+Great work by the support team,positive,train
+The cake tasted delicious,positive,train
+The app works perfectly now,positive,train
+Such a beautiful place to visit,positive,train
+I enjoyed the entire movie,positive,train
+Fantastic quality and fast shipping,positive,train
+The staff made me feel welcome,positive,train
+I would happily recommend this product,positive,train
+The battery life exceeded my expectations,positive,train
+I really appreciate your helpful advice,positive,train
+The concert was brilliant,positive,train
+Our holiday was absolutely lovely,positive,train
+This update is a huge improvement,positive,train
+The meal was fresh and satisfying,positive,train
+I am impressed by the smooth performance,positive,train
+The shoes are comfortable and stylish,positive,train
+A pleasant experience from start to finish,positive,train
+The package arrived safely ahead of schedule,positive,train
+The teacher explained everything clearly,positive,train
+The room was spotless and cozy,positive,train
+Thank you for resolving my issue so quickly,positive,train
+The new feature is incredibly useful,positive,train
+I feel excited about the upcoming release,positive,train
+The coffee here is superb,positive,train
+The price is reasonable for this quality,positive,train
+I am happy with my decision,positive,train
+The camera captures stunning photos,positive,train
+The workshop was informative and engaging,positive,train
+I have no complaints about the service,positive,train
+This is my favorite restaurant in town,positive,train
+The friendly response made my day,positive,train
+The software runs faster than before,positive,train
+A terrific experience overall,positive,train
+The team did an outstanding job,positive,train
+I hate the latest phone update,negative,train
+The service was terrible and rude,negative,train
+Our dinner was cold and tasteless,negative,train
+This purchase was a waste of money,negative,train
+The headphones stopped working immediately,negative,train
+I am disappointed with the delivery,negative,train
+The support team ignored my complaint,negative,train
+The cake was dry and stale,negative,train
+The app keeps crashing every day,negative,train
+The place was filthy and overcrowded,negative,train
+The movie was painfully boring,negative,train
+Poor quality and extremely slow shipping,negative,train
+The staff were unhelpful and dismissive,negative,train
+I would never recommend this product,negative,train
+The battery drains far too quickly,negative,train
+Your advice was useless to me,negative,train
+The concert was a complete disaster,negative,train
+Our holiday was ruined by bad service,negative,train
+This update made everything worse,negative,train
+The meal was greasy and unpleasant,negative,train
+I am frustrated by the constant freezing,negative,train
+The shoes hurt my feet,negative,train
+An awful experience from start to finish,negative,train
+The package arrived damaged and late,negative,train
+The instructions were confusing,negative,train
+The room smelled terrible,negative,train
+My issue is still not resolved,negative,train
+The new feature is annoying,negative,train
+I regret buying this subscription,negative,train
+The coffee tasted burnt,negative,train
+The price is outrageous for such poor quality,negative,train
+I am unhappy with my decision,negative,train
+The camera takes blurry photos,negative,train
+The workshop was disorganized,negative,train
+I have many complaints about the service,negative,train
+This is the worst restaurant in town,negative,train
+The response was insulting,negative,train
+The software is slower than before,negative,train
+A dreadful experience overall,negative,train
+The team failed to deliver,negative,train
+The new phone has a six inch screen,neutral,train
+The restaurant opens at noon,neutral,train
+We ordered two meals and a drink,neutral,train
+The purchase receipt is in my email,neutral,train
+The headphones use a USB cable,neutral,train
+The delivery is scheduled for Thursday,neutral,train
+The support team has three members,neutral,train
+The cake contains flour and sugar,neutral,train
+The app is available on Android,neutral,train
+The building is next to the library,neutral,train
+The movie lasts ninety minutes,neutral,train
+Shipping costs five dollars,neutral,train
+The staff wear blue uniforms,neutral,train
+The product comes in two sizes,neutral,train
+The battery has a capacity of 4000 mAh,neutral,train
+The advice column appears on Mondays,neutral,train
+The concert begins at eight,neutral,train
+Our holiday starts next week,neutral,train
+The update was released yesterday,neutral,train
+The menu lists vegetarian meals,neutral,train
+The performance report is attached,neutral,train
+The shoes are available in black,neutral,train
+The booking is under my name,neutral,train
+The package weighs two kilograms,neutral,train
+The instructions are on page six,neutral,train
+The room is on the second floor,neutral,train
+My issue has ticket number 102,neutral,train
+The new feature is in the settings menu,neutral,train
+The subscription renews in June,neutral,train
+The coffee is served in a cup,neutral,train
+The listed price is twenty dollars,neutral,train
+My decision will be recorded tomorrow,neutral,train
+The camera has two lenses,neutral,train
+The workshop runs for three hours,neutral,train
+The service desk is near the entrance,neutral,train
+The restaurant has twelve tables,neutral,train
+The response was sent at noon,neutral,train
+The software version is 2.1,neutral,train
+The experience survey has five questions,neutral,train
+The team meets every Friday,neutral,train
+Absolutely thrilled with how easy this was,positive,test
+I loved every bite of the pasta,positive,test
+The quick refund was a pleasant surprise,positive,test
+Excellent value and a beautiful finish,positive,test
+I am grateful for the friendly assistance,positive,test
+The hotel stay was genuinely enjoyable,positive,test
+Wonderful performance from everyone involved,positive,test
+The product feels sturdy and works great,positive,test
+I happily renewed my membership,positive,test
+This made me smile all morning,positive,test
+The installation was surprisingly smooth,positive,test
+I would buy it again without hesitation,positive,test
+I am furious that the parcel never arrived,negative,test
+The soup was disgusting and cold,negative,test
+A broken screen after just one day is unacceptable,negative,test
+I feel cheated by the hidden charges,negative,test
+Customer service was no help at all,negative,test
+The hotel bathroom was dirty,negative,test
+The performance was disappointing,negative,test
+The product feels cheap and unreliable,negative,test
+I canceled because the experience was awful,negative,test
+This ruined my entire morning,negative,test
+The installation failed repeatedly,negative,test
+I regret spending my money here,negative,test
+The parcel is listed as dispatched,neutral,test
+Soup is included in the lunch menu,neutral,test
+The screen measures fifteen inches diagonally,neutral,test
+The invoice lists two additional charges,neutral,test
+Customer service is available by email,neutral,test
+The hotel is located near the station,neutral,test
+The performance begins at seven thirty,neutral,test
+The product is made from plastic,neutral,test
+Membership expires at the end of August,neutral,test
+The morning meeting is in room four,neutral,test
+Installation requires a network connection,neutral,test
+The payment was made on Tuesday,neutral,test
+,neutral,train
+bad row,unknown,train
+I love the new design of this phone,positive,train
